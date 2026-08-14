@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.vercel
+.next
+node_modules
+__pycache__
+tryon_uploads
+tryon_outputs
+*.log
+*.tsbuildinfo
+tmp_verify_orders.py

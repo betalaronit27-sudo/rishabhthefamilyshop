@@ -1,0 +1,55 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js build output
+.next/
+/out/
+
+# production artifacts
+/build
+
+# misc
+.DS_Store
+*.pem
+__pycache__/
+*.py[cod]
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+.env
+.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+
+# editor config
+.vscode
+.idea
+*.sublime-project
+*.sublime-workspace
+
+# local/runtime app data
+data/orders.json
+data/messages.json
+tryon_uploads/
+tryon_outputs/
+
+# private operational notes and local verification helpers
+OWNERS_AREA_SETUP.md
+LOCAL_TRYON_SETUP.md
+tmp_verify_orders.py
